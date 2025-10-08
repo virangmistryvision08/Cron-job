@@ -1,0 +1,17 @@
+[
+    {
+        "courseName":"Free Course",
+        "courseImg":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCkj859UfK9m9HAICyOL_fKudIHnfD9ADtsss3F_QXWoBvPSZe8CqyjCeMfw4CgYehfkQ&usqp=CAU",
+        "courseDescription": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Ea, accusamus? Dicta, mollitia! Ab, iusto tempore. Id, delectus optio aliquam laudantium rerum ipsum quos nostrum, debitis quae iure sunt inventore corporis."
+    },
+    {
+        "courseName":"Certified Course",
+        "courseImg":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTgUiJgWY6gPK4lEjy1T-z5SO_yQ0_DY9BHEk_W-coKIVV_mWFrGBPDgTzE6njkbf8BJ8&usqp=CAU",
+        "courseDescription": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Ea, accusamus? Dicta, mollitia! Ab, iusto tempore. Id, delectus optio aliquam laudantium rerum ipsum quos nostrum, debitis quae iure sunt inventore corporis."
+    },
+    {
+        "courseName":"Paid Course",
+        "courseImg":"https://rajrajeshinstitute.com/wp-content/uploads/2020/01/courses-2.jpg",
+        "courseDescription": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Ea, accusamus? Dicta, mollitia! Ab, iusto tempore. Id, delectus optio aliquam laudantium rerum ipsum quos nostrum, debitis quae iure sunt inventore corporis."
+    }
+]
